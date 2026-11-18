@@ -368,7 +368,7 @@
       <h1>Hi, I’m Kaylee.</h1>
 
       <p class="lead">
-        I am a computer science undergrad (grad. 2027) at Texas State University with a variety of experience across
+        I am a computer science undergrad (grad. Dec. 2026) at Texas State University with a variety of experience across
         the data engineering, software development, and HPC space. This is my portfolio.
       </p>
 
@@ -386,7 +386,7 @@
 > kaylee_scanlin
 
 $ echo $STATUS
-> software developer and junior project manager</pre>
+> software engineer @ the launch box</pre>
       </div>
     </section>
 
@@ -407,8 +407,8 @@ $ echo $STATUS
     <section class="columns">
       <article id="about-panel-focus" class="panel">
         <h2 class="t-h2">Focus</h2>
-        <p class="t-body">Currently, I work as a software developer and junior project manager for the High-Performance
-          Computing Engineering lab at Texas State.</p>
+        <p class="t-body">Currently, I work as a <b>software engineer</b> at <b>The Launch Box</b> and as an <b>HPC software developer</b>
+          for the CADS Center at Texas State, where I lead development of the LEAP2 cluster portal.</p>
         <p class="t-body" style="margin-top:0.75rem;">My previous positions include <b>data engineering intern</b> for <b>Pacific
           Northwest National Labs (3 Months)</b> and <b>machine learning engineering intern</b> for the <b>Texas Advanced Computing Center (1 Year).</b>
         </p>
@@ -417,6 +417,7 @@ $ echo $STATUS
       <article id="about-panel-recent" class="panel">
         <h2 class="t-h2">Recent</h2>
         <ul class="t-body">
+          <li><b>The Launch Box - Software Engineer</b></li>
           <li><b>CatForge- Founder</b></li>
           <li><b>LEAP2 Cluster Portal - Lead Engineer</b></li>
           <li><b>Pacific Northwest National Labs</b></li>
@@ -445,6 +446,7 @@ $ echo $STATUS
   </footer>
 
   <script src="/assets/js/theme.js" defer></script>
+  <script src="/assets/js/resume-autodownload.js" defer></script>
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
 
@@ -478,11 +480,18 @@ $ echo $STATUS
         href: "pages/resume.html#resume-exp-tacc"
       },
       {
-        title: "Software Developer and Junior Project Manager - High-Performance Computing Engineering Lab at Texas State",
+        title: "HPC Software Developer - CADS Center, Texas State University",
         type: "Work Experience",
-        summary: "Current role focused on software and project delivery in HPC.",
-        tags: ["hpc", "software development", "project management"],
+        summary: "Current role building the LEAP2 cluster portal with Open OnDemand, React/Next.js, and FastAPI.",
+        tags: ["hpc", "software development", "slurm", "open ondemand"],
         href: "pages/resume.html#resume-exp-cads-leap2"
+      },
+      {
+        title: "The Launch Box - Software Engineer",
+        type: "Work Experience",
+        summary: "Leading a rotating team of 4–6 engineers delivering AI, operations, and workflow automation solutions for client companies.",
+        tags: ["software engineering", "ai", "automation", "agile", "leadership"],
+        href: "pages/resume.html#resume-exp-tlb"
       }
     ];
 
